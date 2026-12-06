@@ -1,103 +1,88 @@
-# Deep Learning & Computer Vision Notebooks
+# Deep Learning & Computer Vision
 
-A collection of hands-on Jupyter notebooks and sample assets exploring **Computer Vision**, **Haar Cascade Face & Eye Detection**, **Optical Character Recognition (OCR)**, and **Face Recognition** using OpenCV, Matplotlib, Tesseract (`pytesseract`), and `face_recognition`.
-
----
-
-## Repository Structure
-
-```text
-Deep Learning/
-├── Computer vision/
-│   ├── demo.ipynb                 # Image loading, grayscale, binary & Otsu thresholding
-│   ├── indi.ipynb                 # OpenCV BGR to Matplotlib RGB conversion
-│   ├── bgr_to_rgb.ipynb           # BGR-to-RGB conversion + rectangle, circle, text drawing
-│   ├── personal_photo.ipynb       # Bounding box and text annotation on a portrait
-│   ├── pratice.ipynb              # Grayscale & binary threshold practice (saves outputs)
-│   └── *.jpeg                     # Sample input and generated output images
-├── Eye_detection/
-│   ├── eye_detection.ipynb        # Eye detection via webcam and video using Haar cascade
-│   ├── haarcascade_eye.xml        # Pre-trained OpenCV Haar cascade for eyes
-│   └── vid1.mp4, vid2.mp4         # Sample test videos
-├── Face detection/
-│   ├── data.ipynb                 # Face detection on static image (img4.jpg)
-│   ├── pratice.ipynb              # Face detection on static image (img7.jpg)
-│   ├── web_cam.ipynb              # Webcam capture with mirrored display
-│   ├── rectangleboxweb.ipynb      # Live webcam face detection with bounding boxes
-│   ├── external_video.ipynb       # Face detection on recorded video (vid2.mp4)
-│   ├── haarcascade_frontalface_default.xml
-│   ├── img1.jpg–img5.jpg, img7.jpg # Sample test images
-│   └── vid1.mp4, vid2.mp4         # Sample test videos
-├── OCR/
-│   ├── intro.ipynb                # Tesseract OCR basics (image_to_string & image_to_data)
-│   ├── pratice.ipynb              # Confidence filtering (>= 50) and target word matching
-│   ├── pratice2.ipynb             # Regex date extraction (dd/mm/yyyy) with bounding boxes
-│   ├── resume.ipynb               # Regex email & 10-digit phone extraction from resume
-│   ├── keyword_resume.ipynb       # Resume keyword matching against a job description list
-│   ├── ocr1.jpeg ... ocr3.jpeg    # Sample OCR input images
-│   ├── resume.png, output.png     # Sample resume and output images
-│   └── Face_Project/
-│       ├── face.ipynb             # Starter notebook importing face_recognition
-│       └── note.txt               # Virtual environment, dlib wheel, and package setup notes
-├── .gitignore
-└── README.md
-```
+Practical computer vision, real-time detection, and optical character recognition (OCR) implementations built with Python, OpenCV, Tesseract, and `face_recognition`.
 
 ---
 
-## Modules Overview
+## Skills & Tech Stack
 
-### 1. Computer Vision (`Computer vision/`)
-Covers core OpenCV image operations and visualization:
-- **Color spaces:** Converting OpenCV's default `BGR` images to `RGB` (`cv2.cvtColor(..., cv2.COLOR_BGR2RGB)`) for `matplotlib.pyplot.imshow`.
-- **Grayscale & Thresholding:** Loading grayscale images (`cv2.IMREAD_GRAYSCALE`), saving processed images (`cv2.imwrite`), and applying `cv2.THRESH_BINARY` and `cv2.THRESH_OTSU`.
-- **Drawing & Annotations:** Drawing rectangles (`cv2.rectangle`), circles (`cv2.circle`), and labels (`cv2.putText`).
+### Core Domains
+![Computer Vision](https://img.shields.io/badge/Computer_Vision-0A66C2?style=for-the-badge)
+![Image Processing](https://img.shields.io/badge/Image_Processing-0277BD?style=for-the-badge)
+![Face Detection](https://img.shields.io/badge/Face_Detection-7B1FA2?style=for-the-badge)
+![Eye Detection](https://img.shields.io/badge/Eye_Detection-512DA8?style=for-the-badge)
+![OCR & Document Parsing](https://img.shields.io/badge/OCR_%26_Document_Parsing-00796B?style=for-the-badge)
 
-### 2. Eye Detection (`Eye_detection/`)
-- Uses `cv2.CascadeClassifier('haarcascade_eye.xml')` with `detectMultiScale` to detect eyes on a live webcam feed (`cv2.VideoCapture(0)`) and on `vid1.mp4` (press `q` to quit the preview window).
-
-### 3. Face Detection (`Face detection/`)
-- Uses `cv2.CascadeClassifier('haarcascade_frontalface_default.xml')` across static images (`data.ipynb`, `pratice.ipynb`), webcam streams (`web_cam.ipynb`, `rectangleboxweb.ipynb`), and video files (`external_video.ipynb`).
-
-### 4. Optical Character Recognition (`OCR/`)
-- Extracts text and word-level bounding boxes with **Tesseract OCR** (`pytesseract.image_to_string` and `pytesseract.image_to_data(..., output_type=pytesseract.Output.DICT)`).
-- Includes practical mini-projects:
-  - Filtering detections by OCR confidence (`conf >= 50`) and counting keyword occurrences (`pratice.ipynb`).
-  - Extracting dates via regex (`pratice2.ipynb`).
-  - Parsing contact details (email and phone numbers) from a resume (`resume.ipynb`).
-  - Scoring and highlighting resume skills against a target keyword list (`keyword_resume.ipynb`).
+### Tools & Libraries
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![Tesseract OCR](https://img.shields.io/badge/Tesseract_OCR-00897B?style=for-the-badge)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
+![Haar Cascades](https://img.shields.io/badge/Haar_Cascades-6A1B9A?style=for-the-badge)
+![Regex](https://img.shields.io/badge/Regex-455A64?style=for-the-badge)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Seaborn](https://img.shields.io/badge/Seaborn-3776AB?style=for-the-badge)
+![dlib](https://img.shields.io/badge/dlib-2E7D32?style=for-the-badge)
+![face_recognition](https://img.shields.io/badge/face__recognition-D84315?style=for-the-badge)
 
 ---
 
-## Setup & Prerequisites
+## Overview
 
-### Core Packages (Computer Vision, Face/Eye Detection, OCR)
+This repository brings together focused Jupyter notebooks and visual test assets covering foundational and applied computer vision workflows:
+
+| Module | Focus Area | Key Techniques |
+| :--- | :--- | :--- |
+| **Computer Vision** | Image processing & annotation | `BGR` to `RGB` conversion, grayscale conversion, binary & Otsu thresholding, shape/text overlays |
+| **Eye Detection** | Real-time & recorded video tracking | OpenCV Haar Cascade classifier (`haarcascade_eye.xml`) on webcam streams and video files |
+| **Face Detection** | Multi-source face localization | Haar Cascade frontal face detection across static images, live webcams, and recorded video |
+| **OCR & Information Extraction** | Text recognition & document parsing | `pytesseract` text extraction, confidence filtering, bounding boxes, regex date/contact parsing, and resume-to-JD skill matching |
+| **Face Recognition** | Facial recognition setup | Virtual environment configuration with `dlib` and `face_recognition` |
+
+---
+
+## Getting Started
+
+### Prerequisites
+- Python 3.x (Python 3.11 recommended for the `dlib` wheel in `OCR/Face_Project`)
+- Jupyter Notebook / JupyterLab
+- [Tesseract OCR](https://github.com/tesseract-ocr/tesseract) installed locally (OCR notebooks reference `C:\Program Files\Tesseract-OCR\tesseract.exe` on Windows)
+
+### Installation
+
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/AMB-007/Deep-Learning.git
+   cd Deep-Learning
+   ```
+
+2. **Install core dependencies**
+   ```bash
+   pip install opencv-python matplotlib pytesseract jupyter
+   ```
+
+3. **Optional: Set up the Face Recognition environment**
+   ```powershell
+   cd OCR/Face_Project
+   python -m venv .venv
+   .venv\Scripts\activate
+
+   pip install numpy pandas seaborn matplotlib scikit-learn opencv-python==4.12.0.8 cmake
+   python -m pip install "<path-to>\dlib-19.24.1-cp311-cp311-win_amd64.whl"
+   pip install face-recognition
+   ```
+
+---
+
+## Usage
+
+Open the notebooks from within their respective module folder so relative paths to sample images, videos, and Haar cascade XML files resolve correctly:
+
 ```bash
-pip install opencv-python matplotlib pytesseract jupyter
+jupyter notebook
 ```
 
-- **Tesseract OCR Engine (Windows):** The OCR notebooks point `pytesseract.pytesseract.tesseract_cmd` to:
-  ```python
-  r"C:\Program Files\Tesseract-OCR\tesseract.exe"
-  ```
-  Install Tesseract OCR locally or update that path if your installation directory differs.
-
-### `OCR/Face_Project` Environment (`dlib` & `face-recognition`)
-Follow [OCR/Face_Project/note.txt](OCR/Face_Project/note.txt) to create a local virtual environment (excluded from Git via `.gitignore`):
-
-```powershell
-cd OCR/Face_Project
-python -m venv .venv
-.venv\Scripts\activate
-
-pip install numpy pandas seaborn matplotlib scikit-learn opencv-python==4.12.0.8 cmake
-# Install the matching Windows dlib wheel for Python 3.11 before face-recognition:
-python -m pip install "<path-to>\dlib-19.24.1-cp311-cp311-win_amd64.whl"
-pip install face-recognition
-```
-
----
-
-## Running the Notebooks
-
-Because the notebooks reference sample images, XML cascades, and videos with relative filenames (e.g., `'face.jpeg'`, `'haarcascade_frontalface_default.xml'`, `'resume.png'`), launch Jupyter from inside each topic's folder (or set that folder as the notebook working directory) before running cells.
+For webcam and video detection notebooks, press **`q`** to close the OpenCV display window cleanly.
