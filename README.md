@@ -40,14 +40,14 @@ This repository brings together focused Jupyter notebooks and visual test assets
 | **Eye Detection** | Real-time & recorded video tracking | OpenCV Haar Cascade classifier (`haarcascade_eye.xml`) on webcam streams and video files |
 | **Face Detection** | Multi-source face localization | Haar Cascade frontal face detection across static images, live webcams, and recorded video |
 | **OCR & Information Extraction** | Text recognition & document parsing | `pytesseract` text extraction, confidence filtering, bounding boxes, regex date/contact parsing, and resume-to-JD skill matching |
-| **Face Recognition** | Facial recognition setup | Virtual environment configuration with `dlib` and `face_recognition` |
+| **Face Recognition** | Face encoding & webcam matching | Loading reference faces, extracting `face_locations` & `face_encodings` with `dlib`/`face_recognition`, and live webcam capture |
 
 ---
 
 ## Getting Started
 
 ### Prerequisites
-- Python 3.x (Python 3.11 recommended for the `dlib` wheel in `OCR/Face_Project`)
+- Python 3.x (Python 3.11 recommended for the `dlib` wheel in `Face_Project`)
 - Jupyter Notebook / JupyterLab
 - [Tesseract OCR](https://github.com/tesseract-ocr/tesseract) installed locally (OCR notebooks reference `C:\Program Files\Tesseract-OCR\tesseract.exe` on Windows)
 
@@ -66,11 +66,11 @@ This repository brings together focused Jupyter notebooks and visual test assets
 
 3. **Optional: Set up the Face Recognition environment**
    ```powershell
-   cd OCR/Face_Project
+   cd Face_Project
    python -m venv .venv
    .venv\Scripts\activate
 
-   pip install numpy pandas seaborn matplotlib scikit-learn opencv-python==4.12.0.8 cmake
+   pip install numpy==1.24.4 pandas seaborn matplotlib scikit-learn opencv-python==4.12.0.8 cmake
    python -m pip install "<path-to>\dlib-19.24.1-cp311-cp311-win_amd64.whl"
    pip install face-recognition
    ```
