@@ -1,0 +1,27 @@
+Creating Environment  in this folder
+
+python -m venv .venv
+
+for activating the virtual Environment
+
+.venv\Scripts\activate
+
+install these packages
+
+pip install numpy
+pip install pandas
+pip install seaborn
+pip install matplotlib
+pip install scikit-learn
+pip install opencv-python==4.12.0.88
+pip install cmake
+dlib - (https://github.com/z-mahmud22/Dlib_Windows_Python3.x/blob/main/dlib-19.24.1-cp311-cp311-win_amd64.whl) download this for installing the dlib
+python -m pip install "C:\Users\arjun\Downloads\dlib-19.24.1-cp311-cp311-win_amd64.whl"
+pip install face-recognition
+
+
+numpy version will not support when we take the face-location and face encoding
+pip uninstall numpy
+pip install numpy==1.24.4
+
+
