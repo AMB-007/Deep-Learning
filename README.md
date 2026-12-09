@@ -41,13 +41,14 @@ This repository brings together focused Jupyter notebooks and visual test assets
 | **Face Detection** | Multi-source face localization | Haar Cascade frontal face detection across static images, live webcams, and recorded video |
 | **OCR & Information Extraction** | Text recognition & document parsing | `pytesseract` text extraction, confidence filtering, bounding boxes, regex date/contact parsing, and resume-to-JD skill matching |
 | **Face Recognition** | Face encoding & webcam matching | Loading reference faces, extracting `face_locations` & `face_encodings` with `dlib`/`face_recognition`, and live webcam capture |
+| **Attendance System** | Automated face attendance logging | Real-time webcam face matching (`face_distance < 0.50`), bounding boxes, and CSV timestamp logging (`student.csv`) |
 
 ---
 
 ## Getting Started
 
 ### Prerequisites
-- Python 3.x (Python 3.11 recommended for the `dlib` wheel in `Face_Project`)
+- Python 3.x (Python 3.11 recommended for the `dlib` wheel in `Face_Project` and `Attendence_project`)
 - Jupyter Notebook / JupyterLab
 - [Tesseract OCR](https://github.com/tesseract-ocr/tesseract) installed locally (OCR notebooks reference `C:\Program Files\Tesseract-OCR\tesseract.exe` on Windows)
 
@@ -64,9 +65,9 @@ This repository brings together focused Jupyter notebooks and visual test assets
    pip install opencv-python matplotlib pytesseract jupyter
    ```
 
-3. **Optional: Set up the Face Recognition environment**
+3. **Optional: Set up the Face Recognition / Attendance environment**
    ```powershell
-   cd Face_Project
+   cd Face_Project   # or cd Attendence_project
    python -m venv .venv
    .venv\Scripts\activate
 
