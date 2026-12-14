@@ -1,6 +1,6 @@
 # Deep Learning & Computer Vision
 
-Practical computer vision, real-time detection, hand tracking, OCR, and speech/voice-enabled AI implementations built with Python, OpenCV, MediaPipe, Tesseract, and `face_recognition`.
+Practical computer vision, real-time detection, landmark & pose tracking, OCR, and speech/voice-enabled AI implementations built with Python, OpenCV, MediaPipe, Tesseract, and `face_recognition`.
 
 ---
 
@@ -12,7 +12,8 @@ Practical computer vision, real-time detection, hand tracking, OCR, and speech/v
 ![Face Detection](https://img.shields.io/badge/Face_Detection-7B1FA2?style=for-the-badge)
 ![Eye Detection](https://img.shields.io/badge/Eye_Detection-512DA8?style=for-the-badge)
 ![OCR & Document Parsing](https://img.shields.io/badge/OCR_%26_Document_Parsing-00796B?style=for-the-badge)
-![Hand Tracking](https://img.shields.io/badge/Hand_Tracking-00695C?style=for-the-badge)
+![Hand & Pose Tracking](https://img.shields.io/badge/Hand_%26_Pose_Tracking-00695C?style=for-the-badge)
+![Face Mesh & Landmarks](https://img.shields.io/badge/Face_Mesh_%26_Landmarks-00838F?style=for-the-badge)
 ![Speech Recognition & TTS](https://img.shields.io/badge/Speech_Recognition_%26_TTS-C62828?style=for-the-badge)
 
 ### Tools & Libraries
@@ -47,7 +48,7 @@ This repository brings together focused Jupyter notebooks and visual test assets
 | **OCR & Information Extraction** | Text recognition & document parsing | `pytesseract` text extraction, confidence filtering, bounding boxes, regex date/contact parsing, and resume-to-JD skill matching |
 | **Face Recognition** | Face encoding, webcam & voice | Loading reference faces, extracting `face_locations` & `face_encodings` with `dlib`/`face_recognition`, and announcing detected names via `pyttsx3` (`face_voice.ipynb`) |
 | **Attendance System** | Automated face attendance logging | Real-time webcam face matching (`face_distance < 0.50`), bounding boxes, and CSV timestamp logging (`student.csv`) |
-| **MediaPipe Hand Tracking** | Real-time hand landmark detection | Hand landmark tracking via `mediapipe` (`solutions.hands`) on live OpenCV webcam streams |
+| **MediaPipe Tracking** | Real-time hand, face & pose landmarks | Live webcam tracking using `mediapipe` `hands`, `face_detection`, `face_mesh`, and `pose` solutions (`hand.ipynb`, `face_landmark.ipynb`, `face_mesh.ipynb`, `pose_landmarker.ipynb`) |
 | **Speech & Voice** | Speech-to-text & text-to-speech | Microphone voice transcription with `SpeechRecognition` (`voice.py`) and offline speech synthesis with `pyttsx3` (`text.py`) |
 
 ---
