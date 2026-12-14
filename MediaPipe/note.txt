@@ -1,0 +1,2 @@
+pip install mediapipe==0.10.18
+np.solutions.hands
