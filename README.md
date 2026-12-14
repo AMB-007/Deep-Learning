@@ -1,6 +1,6 @@
 # Deep Learning & Computer Vision
 
-Practical computer vision, real-time detection, and optical character recognition (OCR) implementations built with Python, OpenCV, Tesseract, and `face_recognition`.
+Practical computer vision, real-time detection, hand tracking, OCR, and speech/voice-enabled AI implementations built with Python, OpenCV, MediaPipe, Tesseract, and `face_recognition`.
 
 ---
 
@@ -12,6 +12,8 @@ Practical computer vision, real-time detection, and optical character recognitio
 ![Face Detection](https://img.shields.io/badge/Face_Detection-7B1FA2?style=for-the-badge)
 ![Eye Detection](https://img.shields.io/badge/Eye_Detection-512DA8?style=for-the-badge)
 ![OCR & Document Parsing](https://img.shields.io/badge/OCR_%26_Document_Parsing-00796B?style=for-the-badge)
+![Hand Tracking](https://img.shields.io/badge/Hand_Tracking-00695C?style=for-the-badge)
+![Speech Recognition & TTS](https://img.shields.io/badge/Speech_Recognition_%26_TTS-C62828?style=for-the-badge)
 
 ### Tools & Libraries
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -27,6 +29,9 @@ Practical computer vision, real-time detection, and optical character recognitio
 ![Seaborn](https://img.shields.io/badge/Seaborn-3776AB?style=for-the-badge)
 ![dlib](https://img.shields.io/badge/dlib-2E7D32?style=for-the-badge)
 ![face_recognition](https://img.shields.io/badge/face__recognition-D84315?style=for-the-badge)
+![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge&logo=mediapipe&logoColor=white)
+![SpeechRecognition](https://img.shields.io/badge/SpeechRecognition-E65100?style=for-the-badge)
+![pyttsx3](https://img.shields.io/badge/pyttsx3-4E342E?style=for-the-badge)
 
 ---
 
@@ -40,8 +45,10 @@ This repository brings together focused Jupyter notebooks and visual test assets
 | **Eye Detection** | Real-time & recorded video tracking | OpenCV Haar Cascade classifier (`haarcascade_eye.xml`) on webcam streams and video files |
 | **Face Detection** | Multi-source face localization | Haar Cascade frontal face detection across static images, live webcams, and recorded video |
 | **OCR & Information Extraction** | Text recognition & document parsing | `pytesseract` text extraction, confidence filtering, bounding boxes, regex date/contact parsing, and resume-to-JD skill matching |
-| **Face Recognition** | Face encoding & webcam matching | Loading reference faces, extracting `face_locations` & `face_encodings` with `dlib`/`face_recognition`, and live webcam capture |
+| **Face Recognition** | Face encoding, webcam & voice | Loading reference faces, extracting `face_locations` & `face_encodings` with `dlib`/`face_recognition`, and announcing detected names via `pyttsx3` (`face_voice.ipynb`) |
 | **Attendance System** | Automated face attendance logging | Real-time webcam face matching (`face_distance < 0.50`), bounding boxes, and CSV timestamp logging (`student.csv`) |
+| **MediaPipe Hand Tracking** | Real-time hand landmark detection | Hand landmark tracking via `mediapipe` (`solutions.hands`) on live OpenCV webcam streams |
+| **Speech & Voice** | Speech-to-text & text-to-speech | Microphone voice transcription with `SpeechRecognition` (`voice.py`) and offline speech synthesis with `pyttsx3` (`text.py`) |
 
 ---
 
@@ -62,7 +69,7 @@ This repository brings together focused Jupyter notebooks and visual test assets
 
 2. **Install core dependencies**
    ```bash
-   pip install opencv-python matplotlib pytesseract jupyter
+   pip install opencv-python matplotlib pytesseract jupyter mediapipe==0.10.18 SpeechRecognition pyaudio pyttsx3
    ```
 
 3. **Optional: Set up the Face Recognition / Attendance environment**
