@@ -49,7 +49,7 @@ This repository brings together focused Jupyter notebooks and visual test assets
 | **Face Recognition** | Face encoding, webcam & voice | Loading reference faces, extracting `face_locations` & `face_encodings` with `dlib`/`face_recognition`, and announcing detected names via `pyttsx3` (`face_voice.ipynb`) |
 | **Attendance System** | Automated face attendance logging | Real-time webcam face matching (`face_distance < 0.50`), bounding boxes, and CSV timestamp logging (`student.csv`) |
 | **MediaPipe Tracking** | Real-time hand, face & pose landmarks | Live webcam tracking using `mediapipe` `hands`, `face_detection`, `face_mesh`, and `pose` solutions (`hand.ipynb`, `face_landmark.ipynb`, `face_mesh.ipynb`, `pose_landmarker.ipynb`) |
-| **Finger MediaPipe Project** | Hand landmark detection project | Real-time webcam hand landmark and connection visualization using `mediapipe` (`Finger_Mediapipe_project/project.ipynb`) |
+| **Finger Project (MediaPipe)** | Hand & fingertip landmark project | Real-time webcam hand landmark visualization and fingertip tracking setup (`MediaPipe/Finger_project/project.ipynb`) |
 | **Speech & Voice** | Speech-to-text & text-to-speech | Microphone voice transcription with `SpeechRecognition` (`voice.py`) and offline speech synthesis with `pyttsx3` (`text.py`) |
 
 ---
