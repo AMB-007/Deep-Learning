@@ -13,6 +13,7 @@ Practical computer vision, real-time detection, landmark & pose tracking, OCR, a
 ![Eye Detection](https://img.shields.io/badge/Eye_Detection-512DA8?style=for-the-badge)
 ![OCR & Document Parsing](https://img.shields.io/badge/OCR_%26_Document_Parsing-00796B?style=for-the-badge)
 ![Hand & Pose Tracking](https://img.shields.io/badge/Hand_%26_Pose_Tracking-00695C?style=for-the-badge)
+![Gesture Recognition](https://img.shields.io/badge/Gesture_Recognition-00897B?style=for-the-badge)
 ![Face Mesh & Landmarks](https://img.shields.io/badge/Face_Mesh_%26_Landmarks-00838F?style=for-the-badge)
 ![Speech Recognition & TTS](https://img.shields.io/badge/Speech_Recognition_%26_TTS-C62828?style=for-the-badge)
 
@@ -50,6 +51,7 @@ This repository brings together focused Jupyter notebooks and visual test assets
 | **Attendance System** | Automated face attendance logging | Real-time webcam face matching (`face_distance < 0.50`), bounding boxes, and CSV timestamp logging (`student.csv`) |
 | **MediaPipe Tracking** | Real-time hand, face & pose landmarks | Live webcam tracking using `mediapipe` `hands`, `face_detection`, `face_mesh`, and `pose` solutions (`hand.ipynb`, `face_landmark.ipynb`, `face_mesh.ipynb`, `pose_landmarker.ipynb`) |
 | **Finger Project (MediaPipe)** | Real-time finger counting | Webcam hand landmark tracking, thumb/finger state detection, and live finger count overlay (`MediaPipe/Finger_project/project.ipynb`) |
+| **Gesture Project (MediaPipe)** | Real-time hand gesture recognition | Single-hand gesture classification (`Fist`, `Stop`, `Peace / Victory`, `Pointing`, `I Love You`, `Call Me`, `OK`, `Thumbs Up`, `Thumbs Down`) with OpenCV overlay (`MediaPipe/Gesture_project/project_Gesture.ipynb`) |
 | **Speech & Voice** | Speech-to-text & text-to-speech | Microphone voice transcription with `SpeechRecognition` (`voice.py`) and offline speech synthesis with `pyttsx3` (`text.py`) |
 
 ---
