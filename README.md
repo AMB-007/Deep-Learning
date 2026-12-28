@@ -1,6 +1,6 @@
 # Deep Learning & Computer Vision
 
-Practical computer vision, real-time detection, landmark & pose tracking, OCR, and speech/voice-enabled AI implementations built with Python, OpenCV, MediaPipe, Tesseract, and `face_recognition`.
+Practical computer vision, real-time detection, landmark & pose tracking, OCR, transfer learning (VGG16), and speech/voice-enabled AI implementations built with Python, OpenCV, MediaPipe, TensorFlow/Keras, Tesseract, and `face_recognition`.
 
 ---
 
@@ -16,6 +16,7 @@ Practical computer vision, real-time detection, landmark & pose tracking, OCR, a
 ![Gesture Recognition](https://img.shields.io/badge/Gesture_Recognition-00897B?style=for-the-badge)
 ![Face Mesh & Landmarks](https://img.shields.io/badge/Face_Mesh_%26_Landmarks-00838F?style=for-the-badge)
 ![Speech Recognition & TTS](https://img.shields.io/badge/Speech_Recognition_%26_TTS-C62828?style=for-the-badge)
+![Transfer Learning](https://img.shields.io/badge/Transfer_Learning-FF6F00?style=for-the-badge)
 
 ### Tools & Libraries
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -34,6 +35,10 @@ Practical computer vision, real-time detection, landmark & pose tracking, OCR, a
 ![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge&logo=mediapipe&logoColor=white)
 ![SpeechRecognition](https://img.shields.io/badge/SpeechRecognition-E65100?style=for-the-badge)
 ![pyttsx3](https://img.shields.io/badge/pyttsx3-4E342E?style=for-the-badge)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
+![VGG16](https://img.shields.io/badge/VGG16-8E24AA?style=for-the-badge)
+![scikit-image](https://img.shields.io/badge/scikit--image-1976D2?style=for-the-badge)
 
 ---
 
@@ -53,6 +58,8 @@ This repository brings together focused Jupyter notebooks and visual test assets
 | **Finger Project (MediaPipe)** | Real-time finger counting | Webcam hand landmark tracking, thumb/finger state detection, and live finger count overlay (`MediaPipe/Finger_project/project.ipynb`) |
 | **Gesture Project (MediaPipe)** | Real-time hand gesture recognition | Single-hand gesture classification (`Fist`, `Stop`, `Peace / Victory`, `Pointing`, `I Love You`, `Call Me`, `OK`, `Thumbs Up`, `Thumbs Down`) with OpenCV overlay (`MediaPipe/Gesture_project/project_Gesture.ipynb`) |
 | **Speech & Voice** | Speech-to-text & text-to-speech | Microphone voice transcription with `SpeechRecognition` (`voice.py`) and offline speech synthesis with `pyttsx3` (`text.py`) |
+| **Transfer Learning — Gender Detection** | Image classification (`VGG16`) | Fine-tuning frozen ImageNet `VGG16` backbone with `ImageDataGenerator` for binary gender classification (`Gender_Transfer_Learning.ipynb`, `Gender_Detection.h5`) |
+| **Transfer Learning — Mask Detection** | Training & real-time inference | Training `VGG16` mask classifier (`Transfer_learning.ipynb`, `Mask_detection.h5`) and real-time webcam face-mask detection with Haar cascades (`mask_detection.ipynb`) |
 
 ---
 
@@ -73,7 +80,7 @@ This repository brings together focused Jupyter notebooks and visual test assets
 
 2. **Install core dependencies**
    ```bash
-   pip install opencv-python matplotlib pytesseract jupyter mediapipe==0.10.18 SpeechRecognition pyaudio pyttsx3
+   pip install opencv-python matplotlib pytesseract jupyter mediapipe==0.10.18 SpeechRecognition pyaudio pyttsx3 tensorflow scikit-image
    ```
 
 3. **Optional: Set up the Face Recognition / Attendance environment**
