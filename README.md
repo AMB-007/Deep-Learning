@@ -1,6 +1,6 @@
 # Deep Learning & Computer Vision
 
-Practical computer vision, real-time detection, landmark & pose tracking, OCR, transfer learning (VGG16), and speech/voice-enabled AI implementations built with Python, OpenCV, MediaPipe, TensorFlow/Keras, Tesseract, and `face_recognition`.
+Practical computer vision, real-time detection, landmark & pose tracking, OCR, transfer learning (VGG16), sequence modeling (RNN/LSTM), and speech/voice-enabled AI implementations built with Python, OpenCV, MediaPipe, TensorFlow/Keras, Tesseract, and `face_recognition`.
 
 ---
 
@@ -17,6 +17,8 @@ Practical computer vision, real-time detection, landmark & pose tracking, OCR, t
 ![Face Mesh & Landmarks](https://img.shields.io/badge/Face_Mesh_%26_Landmarks-00838F?style=for-the-badge)
 ![Speech Recognition & TTS](https://img.shields.io/badge/Speech_Recognition_%26_TTS-C62828?style=for-the-badge)
 ![Transfer Learning](https://img.shields.io/badge/Transfer_Learning-FF6F00?style=for-the-badge)
+![RNN & LSTM](https://img.shields.io/badge/RNN_%26_LSTM-5E35B1?style=for-the-badge)
+![Time Series Forecasting](https://img.shields.io/badge/Time_Series_Forecasting-283593?style=for-the-badge)
 
 ### Tools & Libraries
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -60,6 +62,7 @@ This repository brings together focused Jupyter notebooks and visual test assets
 | **Speech & Voice** | Speech-to-text & text-to-speech | Microphone voice transcription with `SpeechRecognition` (`voice.py`) and offline speech synthesis with `pyttsx3` (`text.py`) |
 | **Transfer Learning — Gender Detection** | Image classification (`VGG16`) | Fine-tuning frozen ImageNet `VGG16` backbone with `ImageDataGenerator` for binary gender classification (`Gender_Transfer_Learning.ipynb`, `Gender_Detection.h5`) |
 | **Transfer Learning — Mask Detection** | Training & real-time inference | Training `VGG16` mask classifier (`Transfer_learning.ipynb`, `Mask_detection.h5`) and real-time webcam face-mask detection with Haar cascades (`mask_detection.ipynb`) |
+| **RNN & LSTM** | Time-series forecasting | Monthly milk production dataset (`monthly_milk_production.csv`) and forecasting notebook (`milk.ipynb`) |
 
 ---
 
